@@ -1,4 +1,5 @@
 db.sql
 passwords.txt
 *.log
+*.csv
 !important.log   
